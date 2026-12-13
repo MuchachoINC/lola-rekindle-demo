@@ -4,7 +4,7 @@ A hands-on demo and pitch for Lola, a prototype for practising the words your fa
 
 ## What it does
 
-Lola helps people who hear a heritage language at home say more of it themselves. According to the pitch page, it works in three steps:
+Lola helps people who hear a heritage language at home say more of it themselves. It works in three steps:
 
 - **Preserve:** family members record the phrases they actually use.
 - **Revisit:** you hear a phrase, say it back, and save your practice.
@@ -17,8 +17,6 @@ The prototype supports Spanish, Urdu and Polish. The pitch says the guided flow 
 - Demo: https://muchachoinc.github.io/lola-rekindle-demo/
 - Pitch: https://muchachoinc.github.io/lola-rekindle-demo/pitch.html
 
-<!-- The links above only work once GitHub Pages is enabled for this repo (Settings > Pages > Deploy from a branch > main, / (root)). -->
-
 ## Screenshots
 
 ![Home screen, Talking with Papá: 2 of 9 phrases marked I can say, and a link to the family archive](img/map.jpg)
@@ -29,14 +27,12 @@ The prototype supports Spanish, Urdu and Polish. The pitch says the guided flow 
 
 ## What's in this repo
 
-This is the built demo only: `index.html`, `pitch.html`, `img/` and the compiled files in `assets/`. The source code lives in a separate private repository. The `.nojekyll` file stops GitHub Pages from running Jekyll on the files, and both pages carry a `noindex` robots tag.
+This is the built demo only: `index.html`, `pitch.html`, `img/` and the compiled files in `assets/`. The source code lives in a separate private repository. The `.nojekyll` file stops GitHub Pages from running Jekyll on the files, and the demo page (`index.html`) carries a `noindex` robots tag.
 
 ## Built with
 
 - React, which appears in the compiled JavaScript bundle (`assets/index-uaYsnR_2.js`).
 - Inter and Kalam fonts, which are bundled in `assets/`.
-
-<!-- TODO: add the build tool and other dependencies once they can be confirmed from the source repo. -->
 
 ## Team
 
