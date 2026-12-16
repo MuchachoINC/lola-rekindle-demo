@@ -197,11 +197,11 @@ const mark=()=>{frames.forEach((f,i)=>f.classList.toggle('on',i===cur));const a=
 const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting&&e.intersectionRatio>.6){cur=frames.indexOf(e.target);mark()}},{root:deck,threshold:[.6]});
 frames.forEach(f=>io.observe(f));
 addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' '||e.key==='PageDown'){e.preventDefault();show(cur+1)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();show(cur-1)}else if(e.key==='n'||e.key==='N'){document.body.classList.toggle('shownotes');mark();fit()}else if(e.key==='f'||e.key==='F'){try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}catch(err){}}else if(e.key==='Home')show(0);else if(e.key==='End')show(frames.length-1)});
-document.querySelectorAll("[data-open-lola]").forEach(button=>button.addEventListener("click",()=>parent.postMessage("lola:try-app",location.origin)));
+document.querySelectorAll("[data-open-lola]").forEach(button=>button.addEventListener("click",()=>{if(parent!==window)parent.postMessage("lola:try-app",location.origin);else location.href="./"}));
 document.getElementById('prev').onclick=()=>show(cur-1);
 document.getElementById('next').onclick=()=>show(cur+1);
 const ro=new ResizeObserver(fit);ro.observe(document.body);fit();
-const h=parseInt((location.hash||'').replace('#s',''),10);if(h>0){cur=h-1;requestAnimationFrame(()=>frames[cur].scrollIntoView({inline:'start'}))}
+const h=parseInt((location.hash||'').replace('#s',''),10);if(h>0){cur=Math.min(frames.length,h)-1;requestAnimationFrame(()=>frames[cur].scrollIntoView({inline:'start'}))}
 mark();
 }
 </script>

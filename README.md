@@ -27,7 +27,7 @@ The prototype supports Spanish, Urdu and Polish. The pitch says the guided flow 
 
 ## Privacy
 
-This public demo has no real voice recordings and no personal data. Every phrase is a sample, the guided scores are rehearsed, and "Hear a computer voice" uses your browser's built-in text-to-speech. The demo never asks for your microphone. Nothing you do is sent to a server: the demo has no backend, no sign-in, no analytics and no cookies. The family recordings made during the Designathon are kept private and were never added to this repository.
+This public demo has no real voice recordings and no personal data. Every phrase is a sample, the guided scores are rehearsed, and "Hear a computer voice" uses your browser's built-in text-to-speech. The demo never asks for your microphone. Lola itself sends nothing you do to a server: it has no backend, no sign-in, no analytics and no cookies. If your browser uses an online text-to-speech voice, your browser may send the sample phrase to its own speech service. The family recordings made during the Designathon are kept private and were never added to this repository.
 
 ## What's in this repo
 
@@ -35,7 +35,7 @@ This is the built demo only: `index.html`, `pitch.html`, `img/` and the compiled
 
 ## Reporting a problem
 
-If you spot something in this repository that looks private or unsafe, please open an issue or see [SECURITY.md](SECURITY.md).
+If you spot something in this repository that looks private or unsafe, please report it privately as described in [SECURITY.md](SECURITY.md) rather than in a public issue.
 
 ## Built with
 
